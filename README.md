@@ -2,7 +2,13 @@
 
 Independent portfolio prototype using entirely synthetic railcar data; not affiliated with CN or connected to production systems.
 
-## Working demo
+## Dashboard walkthrough
+
+![Animated RailFlow KPI walkthrough](railflow-demo.gif)
+
+The animation illustrates the dashboard's deterministic sample data and terminal/ownership filtering. It is an animated visualization, not a screen recording.
+
+## Interactive demo
 [Open the interactive HTML dashboard source / download](demo.html). Download the file and open it in any modern browser; no installation or server is required. GitHub displays source rather than executing HTML. A hosted Pages deployment is not configured.
 
 ## Business problem
